@@ -1,0 +1,80 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'montserrat', sans-serif;
+}
+.main-container {
+  background: #20413C;
+  max-width: 350px;
+  border-radius: 10px;
+  min-height: 500px;
+  margin: 50px auto;
+  overflow: scroll;
+}
+
+.input-and-button {
+  display: flex;
+  justify-content: space-between;
+  background: #1f1f1f;
+  padding: 1em;
+  width: 100%;
+}
+.input-and-button input {
+  margin-right: 10px;
+}
+.textInput {
+  width: 226px;
+  height: 39px;
+  border-radius: 5px;
+  padding: 1em;
+  background: #EAEAEA;
+  border: 2px white;
+}
+.textInput:focus {
+  outline: none;
+  border: 2px solid white;
+}
+.add-todo {
+  background: #098009;
+  color: white;
+  width: 77px;
+  height: 39px;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.list {
+  display: flex;
+  flex-direction: column-reverse;
+  margin-top: 10px;
+  justify-content: flex-start;
+  padding: 1em;
+  gap: 5px;
+
+}
+.list li {
+  list-style: none;
+  color: rgba(212, 212, 212, 0.829);
+  background: rgba(100, 100, 100, 0.342);
+  border-radius: 5px;
+  padding: 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.remove-links {
+  color: rgba(255, 72, 72, 0.753);
+}
+.name-link {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+.date {
+  font-size: 0.7em;
+}
